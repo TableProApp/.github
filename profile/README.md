@@ -5,7 +5,7 @@
 <h1 align="center">TablePro</h1>
 
 <p align="center">
-  Free, open-source database clients with native apps for macOS, Linux, iPhone and iPad.
+  Free, open-source database clients with native apps for macOS, Windows, Linux, iPhone and iPad.
 </p>
 
 <p align="center">
@@ -34,14 +34,14 @@
 |---|---|---|
 | macOS 13+ | Stable | [Download for Mac](https://tablepro.app/download) or `brew install --cask tablepro` |
 | iPhone and iPad (iOS / iPadOS 18+) | Stable; no license needed | [Get TablePro for iPhone and iPad](https://tablepro.app/ios) |
-| Linux (amd64 and arm64) | Public beta | [Install guide](https://docs.tablepro.app/linux/install): beta PPA for Ubuntu 26.04/26.10, beta COPR for Fedora 44/45, Flatpak for other distributions |
-| Windows | In development; not released | [Source](https://github.com/TableProApp/TablePro/tree/main/windows) |
+| Windows 10 (1809+) and 11 (x64 and Arm64) | Stable | [Microsoft Store](https://apps.microsoft.com/detail/9NP29CB9L13X) |
+| Linux (amd64 and arm64) | Stable | [Install guide](https://docs.tablepro.app/linux/install): PPA for Ubuntu 26.04/26.10, COPR for Fedora 44/45, Flatpak for other distributions |
 
 Linux also has .deb, .rpm and Flatpak bundles on [GitHub Releases](https://github.com/TableProApp/TablePro/releases). Native Linux packages need GNOME 50 libraries; Flatpak provides its own runtime.
 
 ## Databases
 
-Query databases and edit data in a native interface. Database support varies by platform: see the [Mac database list](https://tablepro.app/databases) and [Linux connection guide](https://docs.tablepro.app/linux/connect).
+Query databases and edit data in a native interface. Database support varies by platform: see the [Mac database list](https://tablepro.app/databases), and the connection guides for [Windows](https://docs.tablepro.app/windows/connections) and [Linux](https://docs.tablepro.app/linux/connections).
 
 ## Repositories
 

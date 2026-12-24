@@ -10,8 +10,8 @@ Do not open a public issue, discussion or pull request for a vulnerability.
 
 Include:
 
-- The affected app, plugin, library or site, and its version or commit. Include whether it is a stable release, a Linux beta or a development build.
-- The platform and OS version: macOS, iOS/iPadOS, Linux or a Windows development build. On Linux, include the distribution and package format. Include the database type when a driver is involved.
+- The affected app, plugin, library or site, and its version or commit. Include whether it is a stable release, a beta or a development build.
+- The platform and OS version: macOS, iOS/iPadOS, Windows or Linux. On Linux, include the distribution and package format. Include the database type when a driver is involved.
 - Steps to reproduce, or a proof of concept.
 - What an attacker gains: the data or access exposed.
 
