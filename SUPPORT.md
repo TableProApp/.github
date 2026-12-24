@@ -1,7 +1,6 @@
 # Getting help
 
-- **Docs:** [docs.tablepro.app](https://docs.tablepro.app), and [Troubleshooting](https://docs.tablepro.app/troubleshooting) for common problems.
-- **Linux beta:** [Install](https://docs.tablepro.app/linux/install) and [Linux troubleshooting](https://docs.tablepro.app/linux/troubleshooting).
+- **Docs:** [docs.tablepro.app](https://docs.tablepro.app), and troubleshooting for common problems on [Mac](https://docs.tablepro.app/mac/troubleshooting), [Windows](https://docs.tablepro.app/windows/troubleshooting) and [Linux](https://docs.tablepro.app/linux/troubleshooting).
 - **Questions:** [GitHub Discussions](https://github.com/TableProApp/TablePro/discussions) or [Discord](https://discord.gg/hCNmUUbnD4).
 - **Bugs and feature requests** for the app or a plugin: [TablePro issues](https://github.com/TableProApp/TablePro/issues).
 - **License, billing or account:** email hello@tablepro.app.

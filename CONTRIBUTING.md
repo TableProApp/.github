@@ -6,7 +6,7 @@ This is the default guide for every TableProApp repository that has no CONTRIBUT
 
 | Repository | What it holds | Start here |
 |---|---|---|
-| [TablePro](https://github.com/TableProApp/TablePro) | Native apps for Apple and Linux, Windows development, plugins and the shared core | [CONTRIBUTING.md](https://github.com/TableProApp/TablePro/blob/main/CONTRIBUTING.md) |
+| [TablePro](https://github.com/TableProApp/TablePro) | Native apps for Apple, Windows and Linux, plugins and the shared core | [CONTRIBUTING.md](https://github.com/TableProApp/TablePro/blob/main/CONTRIBUTING.md) |
 | [docs](https://github.com/TableProApp/docs) | docs.tablepro.app | [README](https://github.com/TableProApp/docs#readme) |
 | [web](https://github.com/TableProApp/web) | tablepro.app | [CONTRIBUTING.md](https://github.com/TableProApp/web/blob/main/CONTRIBUTING.md) |
 | [integrations](https://github.com/TableProApp/integrations) | The registry of integrations that work with TablePro | [CONTRIBUTING.md](https://github.com/TableProApp/integrations/blob/main/CONTRIBUTING.md) |
